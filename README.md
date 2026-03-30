@@ -308,6 +308,20 @@ Ittefaqe Edu
 
 ---
 
+## ⚠️ Important Note
+
+> 🚨 This repository is **documentation-only**.  
+> The actual source code is maintained in a **private repository**.
+
+If you are:
+- 💼 Recruiter / HR  
+- 🤝 Contributor  
+- 👨‍💻 Developer interested in collaboration  
+
+📩 Feel free to contact: **memongulam45@gmail.com**
+
+---
+
 # 👤 Author
 
 **Gulam Mohyudin Memon** <br>
